@@ -1,8 +1,8 @@
-<div align="center">
+ <div align="center">
 
 # Hey, I'm Leon
 
-### Software Developer · Problem Solver · Co-Founder · Penetration Testing Enthusiast
+### Software Developer · Problem Solver · Founder · Penetration Testing Enthusiast
 
 <p>
   <em>I invest in who I'm becoming, so I can build what I once wished existed.</em>
@@ -65,6 +65,7 @@ Alongside software engineering, I'm interested in **cybersecurity and penetratio
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=go&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ### Databases
@@ -75,9 +76,13 @@ Alongside software engineering, I'm interested in **cybersecurity and penetratio
 ### AI
 
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-646464?style=flat-square)
+![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-00A67E?style=flat-square)
 ![Embeddings](https://img.shields.io/badge/Embeddings-6C63FF?style=flat-square)
+![Vector Search](https://img.shields.io/badge/Vector_Search-FF6B6B?style=flat-square)
+![Semantic Search](https://img.shields.io/badge/Semantic_Search-00897B?style=flat-square)
 
 ### DevOps & Tools
 
