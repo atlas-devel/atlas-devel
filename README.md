@@ -5,7 +5,7 @@
 ### Software Developer · Problem Solver · Founder · Penetration Testing Enthusiast
 
 <p>
-  <em>I invest in who I'm becoming, so I can build what I once wished existed.</em>
+  <em>I  in who I'm becoming, so I can build what I once wished existed.</em>
 </p>
 
 <br>
