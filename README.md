@@ -1,6 +1,6 @@
  <div align="center">
 
-# Hey, I'm Leon
+# Helo, I'm Leon
 
 ### Software Developer · Problem Solver · Founder · Penetration Testing Enthusiast
 
